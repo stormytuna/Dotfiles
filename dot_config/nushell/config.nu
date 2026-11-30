@@ -3,6 +3,7 @@ $env.path = ($env.path | prepend "/home/stormytuna/.scripts" | prepend "/home/st
 $env.config.show_banner = false
 $env.config.buffer_editor = "nvim"
 $env.config.table.mode = "thin"
+$env.config.status_line.enable = false
 $env.editor = "nvim"
 
 # NixOS update stuff
