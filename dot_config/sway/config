@@ -75,6 +75,7 @@ bindsym super+alt+comma exec grim -g "$(slurp -o -c '#ff0000ff')" -t ppm - | sat
 
 ## Misc
 bindsym super+q kill
+bindsym super+alt+ctrl+shift+q exec ~/.config/sway/scripts/force-kill.sh
 bindsym super+b floating toggle
 bindsym super+g fullscreen toggle
 bindsym super+t exec kitty
