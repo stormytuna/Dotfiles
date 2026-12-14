@@ -1,4 +1,4 @@
-$env.path = ($env.path | prepend "/home/stormytuna/.scripts" | prepend "/home/stormytuna/.local/bin")
+$env.path = ($env.path | prepend "/home/stormytuna/.scripts" | prepend "/home/stormytuna/.local/bin" | prepend "/home/stormytuna/go/bin")
 
 $env.config.show_banner = false
 $env.config.buffer_editor = "nvim"
